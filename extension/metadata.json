@@ -1,0 +1,13 @@
+{
+  "uuid": "power-status@saral",
+  "name": "Power Input & Usage Monitor",
+  "description": "Displays real-time power input (AC / USB-C PD) and power usage / battery flow in the GNOME top bar with a detailed breakdown menu.",
+  "version": 1,
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.power-status"
+}
